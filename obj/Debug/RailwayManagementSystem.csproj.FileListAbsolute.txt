@@ -1,0 +1,9 @@
+C:\Users\alyona\source\repos\RailwayManagementSystem\RailwayManagementSystem\obj\Debug\RailwayManagementSystem.csproj.AssemblyReference.cache
+C:\Users\alyona\source\repos\RailwayManagementSystem\RailwayManagementSystem\obj\Debug\RailwayManagementSystem.Properties.Resources.resources
+C:\Users\alyona\source\repos\RailwayManagementSystem\RailwayManagementSystem\obj\Debug\RailwayManagementSystem.csproj.GenerateResource.cache
+C:\Users\alyona\source\repos\RailwayManagementSystem\RailwayManagementSystem\obj\Debug\RailwayManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\alyona\source\repos\RailwayManagementSystem\RailwayManagementSystem\bin\Debug\RailwayManagementSystem.exe.config
+C:\Users\alyona\source\repos\RailwayManagementSystem\RailwayManagementSystem\bin\Debug\RailwayManagementSystem.exe
+C:\Users\alyona\source\repos\RailwayManagementSystem\RailwayManagementSystem\bin\Debug\RailwayManagementSystem.pdb
+C:\Users\alyona\source\repos\RailwayManagementSystem\RailwayManagementSystem\obj\Debug\RailwayManagementSystem.exe
+C:\Users\alyona\source\repos\RailwayManagementSystem\RailwayManagementSystem\obj\Debug\RailwayManagementSystem.pdb
